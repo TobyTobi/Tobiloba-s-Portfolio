@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tobiloba Babajide - Data Analyst & 2X Tableau Ambassador</title>
-<meta name="description" content="Tobiloba Babajide - Data Analyst, Analytics Engineer and 2X Tableau Ambassador. dbt, Amazon Redshift, SQL and Tableau dashboards used across marketing, revenue and call-center operations.">
+<meta name="description" content="Tobiloba Babajide - Data Analyst, Analytics Engineer and 2X Tableau Ambassador. dbt, Amazon Redshift, SQL and Tableau dashboards across marketing, revenue, call-center and claims operations.">
 
 <!-- Open Graph / LinkedIn -->
 <meta property="og:type" content="website">
@@ -18,7 +18,7 @@
 <!-- Twitter / X -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Tobiloba Babajide - Data Analyst & 2X Tableau Ambassador">
-<meta name="twitter:description" content="dbt · Amazon Redshift · SQL · Tableau. 7× Viz of the Day on Tableau Public.">
+<meta name="twitter:description" content="dbt · Amazon Redshift · SQL · Tableau · Claude Code. 7× Viz of the Day on Tableau Public.">
 <meta name="twitter:image" content="https://tobiloba-babajide.netlify.app/headshot.jpg">
 
 <!--
@@ -86,7 +86,7 @@
   .nav-links { display: flex; gap: 1.9rem; list-style: none; align-items: center; }
   .nav-links a {
     text-decoration: none; color: var(--ink-soft); font-size: 0.85rem; font-weight: 500;
-    letter-spacing: 0.01em; transition: color .2s;
+    letter-spacing: 0.01em; transition: color .2s; white-space: nowrap;
   }
   .nav-links a:hover, .nav-links a.active { color: var(--accent-dark); }
   .nav-cta {
@@ -308,7 +308,7 @@
     box-shadow: 0 20px 44px -20px rgba(26,26,26,0.22);
   }
   .proj-thumb {
-    aspect-ratio: 4 / 3; background: var(--bg-alt); overflow: hidden; position: relative;
+    aspect-ratio: 736 / 454; background: var(--bg-alt); overflow: hidden; position: relative;
     border-bottom: 1px solid var(--line);
   }
   .proj-thumb img {
@@ -317,7 +317,7 @@
   }
   .proj:hover .proj-thumb img { transform: scale(1.04); }
   .proj-year {
-    position: absolute; top: 0.8rem; left: 0.8rem;
+    position: absolute; bottom: 0.8rem; left: 0.8rem;
     font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.05em;
     background: rgba(26,26,26,0.82); color: #fff; padding: 0.24rem 0.65rem; border-radius: 100px;
     backdrop-filter: blur(4px);
@@ -339,6 +339,8 @@
   .proj-all p { color: #B8B4AC; flex: 0; }
   .proj-all .proj-link { color: var(--accent); }
   .proj-all:hover { border-color: var(--accent); }
+
+  .tool-group.wide { grid-column: 1 / -1; }
 
   /* ---------- CREDENTIALS ---------- */
   .creds { background: var(--bg-alt); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -382,7 +384,7 @@
   /* ---------- RECOGNITION ---------- */
   .recognition {
     background: var(--ink); border-radius: 22px; padding: 3rem;
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem;
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem;
   }
   .recog { text-align: center; }
   .recog b {
@@ -452,6 +454,10 @@
   .reveal.in { opacity: 1; transform: none; }
 
   /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 1100px) and (min-width: 901px) {
+    .nav { padding-left: 1.2rem; padding-right: 1.2rem; }
+    .nav-links { gap: 1.05rem; }
+  }
   @media (max-width: 900px) {
     .projects-grid, .comm-grid { grid-template-columns: repeat(2, 1fr); }
     .about-grid, .creds-grid, .tools-grid, .cases-grid { grid-template-columns: 1fr; }
@@ -461,7 +467,7 @@
     .hero-photo { width: 220px; height: 220px; }
     .recognition { grid-template-columns: 1fr; gap: 1.8rem; padding: 2.2rem; }
   }
-  @media (max-width: 640px) {
+  @media (max-width: 900px) {
     .nav-links {
       display: none; position: absolute; top: 100%; left: 0; right: 0;
       background: var(--bg); border-bottom: 1px solid var(--line);
@@ -469,6 +475,8 @@
     }
     .nav-links.open { display: flex; }
     .nav-toggle { display: block; }
+  }
+  @media (max-width: 640px) {
     .projects-grid, .comm-grid { grid-template-columns: 1fr; }
     .hero { padding-top: 8.5rem; }
     .xp { padding: 1.5rem 1.4rem; }
@@ -488,7 +496,7 @@
       <li><a href="#experience">Experience</a></li>
       <li><a href="#tools">Tools</a></li>
       <li><a href="#cases">Case Studies</a></li>
-      <li><a href="#projects">Projects</a></li>
+      <li><a href="#projects">Tableau</a></li>
       <li><a href="#credentials">Credentials</a></li>
       <li><a href="#community">Community</a></li>
       <li><a class="nav-cta" href="#contact">Contact</a></li>
@@ -509,7 +517,7 @@
             I'm Tobiloba Babajide - a data analyst with 3+ years spanning analytics engineering and applied
             economic research. I build the full path from raw source data to governed reporting: dbt models in
             Amazon Redshift, validated metric definitions, and Tableau dashboards that teams use without an
-            analyst in the loop.
+            analyst in the loop. I also use Claude and AI coding agents to audit pipelines and build data tools.
           </p>
           <div class="availability">Currently: Data Analyst @ LexHive · Open to opportunities</div>
           <div class="hero-actions">
@@ -524,7 +532,7 @@
       </div>
       <div class="hero-stats reveal">
         <div class="stat"><b>3<i>+</i></b><span>Years in analytics</span></div>
-        <div class="stat"><b>10</b><span>Production dashboards owned end to end</span></div>
+        <div class="stat"><b>15<i>+</i></b><span>Production dashboards owned end to end</span></div>
         <div class="stat"><b>7<i>×</i></b><span>Viz of the Day on Tableau Public</span></div>
         <div class="stat"><b>2<i>×</i></b><span>Tableau Ambassador</span></div>
       </div>
@@ -541,7 +549,7 @@
       <div class="about-grid reveal">
         <div class="about-text">
           <p>
-            I build analytics that <strong>6 teams across marketing, revenue, and call-center operations</strong>
+            I build analytics that <strong>6 teams across marketing, revenue, call-center, and claims operations</strong>
             rely on daily - from campaign-to-close funnel tracking to performance reporting on human- and
             AI-handled calls. Recent work cut dashboard load times from over 2 minutes to 15 seconds and
             removed roughly <strong>400 hours of manual preparation a year</strong> from a weekly reporting cycle.
@@ -552,6 +560,10 @@
             economic data into plain-language insight for non-technical readers.
           </p>
           <p>
+            I use <strong>Claude and AI coding agents</strong> to audit data sources, refactor dbt models, and
+            build internal data tools - and I validate every result against source data.
+          </p>
+          <p>
             Outside work I'm a <strong>2X Tableau Ambassador and Community Leader</strong>, a Lagos Tableau
             User Group volunteer, and an educator who has trained 100+ students to entry-level job readiness.
           </p>
@@ -559,6 +571,7 @@
         <div class="about-facts">
           <div class="fact"><div class="fact-icon">◎</div><div><b>Analytics engineering</b><span>dbt staging & mart models in Amazon Redshift, Git-versioned</span></div></div>
           <div class="fact"><div class="fact-icon">▦</div><div><b>Business intelligence</b><span>Tableau Desktop, Prep, Server & Cloud - design to publishing</span></div></div>
+          <div class="fact"><div class="fact-icon">✦</div><div><b>AI-assisted development</b><span>Claude Code, coding agents, agent skills & MCP</span></div></div>
           <div class="fact"><div class="fact-icon">∿</div><div><b>Economic research</b><span>Price-index, inflation & affordability analysis</span></div></div>
           <div class="fact"><div class="fact-icon">✎</div><div><b>Metric definition</b><span>Ambiguous requests → scoped written specifications</span></div></div>
         </div>
@@ -582,15 +595,19 @@
           </div>
           <div class="xp-loc">Remote</div>
           <ul>
-            <li>Own the analytics layer end to end for 10 production dashboards - from dbt models in the Amazon Redshift data warehouse through to published Tableau Server output - used monthly by 10+ stakeholders across 6 business teams.</li>
-            <li>Build full-funnel reporting for Ads & Marketing and Revenue Operations: dbt marts that unify campaign, lead-source, and pipeline status-change data so conversion is tracked consistently from first campaign touch through closed revenue.</li>
-            <li>Model call-level data for Call Center Operations and Voice AI into one schema covering human- and AI-handled calls, joined to quality-review outcomes - powering real-time dashboards of call volumes, outcomes, and agent performance.</li>
-            <li>Define conversion, pipeline, and pricing metrics with the teams that use them, translating ambiguous requests into scoped written specifications before any build begins.</li>
-            <li>Rebuilt the ELT processes behind 8 of the 10 dashboards; load times on the heaviest views dropped from over 2 minutes to 15 seconds - an 8× improvement.</li>
-            <li>Consolidated 10 source systems, including Redshift and MySQL, into 1 governed environment of Git-versioned staging and mart dbt models, replacing conflicting per-team extracts.</li>
-          </ul>
+              <li>Own end-to-end analytics for 15+ production Tableau dashboards, supporting 10+ stakeholders across 6 business teams, from dbt modeling in Amazon Redshift to Tableau Server deployment.</li>
+              <li>Re-engineered ELT workflows for 80% of production dashboards, reducing load times from over 2 minutes to 15 seconds - an 8× improvement.</li>
+              <li>Integrate 10 disparate data sources, including Redshift and MySQL, into a centralized, Git-versioned dbt environment with standardized KPIs.</li>
+              <li>Built a 10-dashboard claims-operations suite covering case lifecycle, churn, caseload, financial, and staff performance, with cohort retention views, filing maturity curves, and access-restricted reporting.</li>
+              <li>Use Claude to audit and streamline Tableau data sources, producing 30 dependency reports that trace unused and duplicate fields, and comparing cleaned flows against production before release.</li>
+              <li>Refactored dbt models with AI coding agents to parse each JSON payload once instead of once per field, adding data tests and confirming identical output on a model of 800,000+ rows.</li>
+              <li>Developed unified Call Center and Voice AI analytics covering human- and AI-handled calls, monitoring 8+ performance metrics alongside LLM, voice, and token costs.</li>
+              <li>Prototyped a live-data analytics web app with Python, JavaScript, and Tableau's VizQL Data Service, reconciling 96 measures cell for cell against the published dashboard.</li>
+              <li>Build full-funnel marketing, sales, and revenue analytics, plus conversion analyses including lead maturity curves, cohorts, conversion decay, and handoff latency.</li>
+              <li>Led data quality, governance, and documentation: resolved reporting discrepancies, masked exposed personal data in Tableau Prep flows, and wrote 20+ data dictionaries, pipeline guides, and process documents.</li>
+            </ul>
           <div class="xp-tags">
-            <span class="tag">dbt</span><span class="tag">Amazon Redshift</span><span class="tag">Tableau Server</span><span class="tag">SQL</span><span class="tag">Git</span>
+            <span class="tag">dbt</span><span class="tag">Amazon Redshift</span><span class="tag">Tableau Server</span><span class="tag">SQL</span><span class="tag">Git</span><span class="tag">Claude Code</span><span class="tag">Voice AI</span>
           </div>
         </article>
 
@@ -667,6 +684,12 @@
             <span class="chip">dbt (staging & mart models)</span><span class="chip">Amazon Redshift</span><span class="chip">BigQuery</span><span class="chip">SQL Server</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">Data Modeling</span><span class="chip">ETL/ELT Pipelines</span><span class="chip">Git</span><span class="chip">Reproducible Workflows</span>
           </div>
         </div>
+        <div class="tool-group wide reveal">
+          <h3>AI-Assisted Development</h3>
+          <div class="chips">
+            <span class="chip">Claude Code</span><span class="chip">AI Coding Agents</span><span class="chip">Agent Skills</span><span class="chip">Model Context Protocol (MCP)</span><span class="chip">Data Auditing & QA with AI</span><span class="chip">Voice AI Analytics</span>
+          </div>
+        </div>
         <div class="tool-group reveal">
           <h3>Methods</h3>
           <div class="chips">
@@ -676,7 +699,7 @@
         <div class="tool-group reveal">
           <h3>Programming & Domain</h3>
           <div class="chips">
-            <span class="chip">Python</span><span class="chip">R</span><span class="chip">Excel (Advanced)</span><span class="chip">Economic & Price-Index Analysis</span><span class="chip">Inflation & Affordability Trends</span><span class="chip">Campaign & Lead-Funnel Analytics</span><span class="chip">Pipeline & Conversion Metrics</span>
+            <span class="chip">Python</span><span class="chip">R</span><span class="chip">Excel (Advanced)</span><span class="chip">Economic & Price-Index Analysis</span><span class="chip">Inflation & Affordability Trends</span><span class="chip">Campaign & Lead-Funnel Analytics</span><span class="chip">Pipeline & Conversion Metrics</span><span class="chip">Claims Operations</span>
           </div>
         </div>
       </div>
@@ -697,7 +720,7 @@
           <h3>Rebuilding a reporting stack that couldn't keep up</h3>
           <dl>
             <dt>Problem</dt>
-            <dd>10 production dashboards fed by per-team extracts from 10 different source systems. Teams saw conflicting versions of the same metrics, transformation logic lived inside Tableau workbooks, and the heaviest views took over 2 minutes to load.</dd>
+            <dd>Production dashboards fed by per-team extracts from 10 different source systems. Teams saw conflicting versions of the same metrics, transformation logic lived inside Tableau workbooks, and the heaviest views took over 2 minutes to load.</dd>
             <dt>Approach</dt>
             <dd>Moved transformation logic out of workbooks and into Git-versioned dbt staging and mart models in Amazon Redshift. Standardised statuses and timestamps across campaign, lead-source, and pipeline data, and wrote scoped metric specifications with each consuming team before rebuilding.</dd>
           </dl>
@@ -738,6 +761,84 @@
       </div>
       <div class="projects-grid">
 
+        <a class="proj reveal" data-cat="creative" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/AGardenofResolutionsMakeoverMondayWK502026/Agardenofresolutions" target="_blank" rel="noopener">
+          <div class="proj-thumb">
+            <span class="proj-year">2026</span>
+            <img src="https://public.tableau.com/static/images/AG/AGardenofResolutionsMakeoverMondayWK502026/Agardenofresolutions/4_3.png" alt="A Garden of Resolutions dashboard" loading="lazy">
+          </div>
+          <div class="proj-body">
+            <h3>A Garden of Resolutions</h3>
+            <p>Makeover Monday week 50: New Year's resolution tweets drawn as a garden, one flower for each kind of promise.</p>
+            <div class="proj-tags"><span class="tag">Makeover Monday</span><span class="tag">Social</span></div>
+            <span class="proj-link">View on Tableau Public →</span>
+          </div>
+        </a>
+
+        <a class="proj reveal" data-cat="creative" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/HimalayanStoryMOMWK482026/HimalayanStory" target="_blank" rel="noopener">
+          <div class="proj-thumb">
+            <span class="proj-year">2026</span>
+            <img src="https://public.tableau.com/static/images/Hi/HimalayanStoryMOMWK482026/HimalayanStory/4_3.png" alt="Himalayan Story dashboard" loading="lazy">
+          </div>
+          <div class="proj-body">
+            <h3>Himalayan Story</h3>
+            <p>Makeover Monday week 48: a story of Himalayan expeditions built on the Himalayan Database.</p>
+            <div class="proj-tags"><span class="tag">Makeover Monday</span><span class="tag">Storytelling</span></div>
+            <span class="proj-link">View on Tableau Public →</span>
+          </div>
+        </a>
+
+        <a class="proj reveal" data-cat="creative" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/USAirlineGroundingsNov11-142026-DataAppMOMWK492026/USAirportGroundingsNov11-142026" target="_blank" rel="noopener">
+          <div class="proj-thumb">
+            <span class="proj-year">2026</span>
+            <img src="https://public.tableau.com/static/images/US/USAirlineGroundingsNov11-142026-DataAppMOMWK492026/USAirportGroundingsNov11-142026/4_3.png" alt="US Airline Groundings - Data App dashboard" loading="lazy">
+          </div>
+          <div class="proj-body">
+            <h3>US Airline Groundings - Data App</h3>
+            <p>Makeover Monday week 49: US flight cancellations from 11 to 14 November 2026, delivered as a Tableau data app.</p>
+            <div class="proj-tags"><span class="tag">Data App</span><span class="tag">Aviation</span></div>
+            <span class="proj-link">View on Tableau Public →</span>
+          </div>
+        </a>
+
+        <a class="proj reveal" data-cat="creative" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/SquirrelSightingsinNYC2020MakeOverMonday/SquirrelSightingsinNYC" target="_blank" rel="noopener">
+          <div class="proj-thumb">
+            <span class="proj-year">2026</span>
+            <img src="https://public.tableau.com/static/images/Sq/SquirrelSightingsinNYC2020MakeOverMonday/SquirrelSightingsinNYC/4_3.png" alt="Squirrel Sightings in NYC - Data App dashboard" loading="lazy">
+          </div>
+          <div class="proj-body">
+            <h3>Squirrel Sightings in NYC - Data App</h3>
+            <p>Makeover Monday data app exploring squirrel sightings recorded in New York City.</p>
+            <div class="proj-tags"><span class="tag">Data App</span><span class="tag">Mapping</span></div>
+            <span class="proj-link">View on Tableau Public →</span>
+          </div>
+        </a>
+
+        <a class="proj reveal" data-cat="people" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/USPopulation1790-1990MOMWK422026/U_S_Census1790-1990" target="_blank" rel="noopener">
+          <div class="proj-thumb">
+            <span class="proj-year">2026</span>
+            <img src="https://public.tableau.com/static/images/US/USPopulation1790-1990MOMWK422026/U_S_Census1790-1990/4_3.png" alt="US Population 1790 - 1990 dashboard" loading="lazy">
+          </div>
+          <div class="proj-body">
+            <h3>US Population 1790 - 1990</h3>
+            <p>Two centuries of US Census population change.</p>
+            <div class="proj-tags"><span class="tag">Census</span><span class="tag">History</span></div>
+            <span class="proj-link">View on Tableau Public →</span>
+          </div>
+        </a>
+
+        <a class="proj reveal" data-cat="people" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/DifferenceinWorldPopulation2000-2025MakeoverMondayW392026/PopulationDifference2000-2005" target="_blank" rel="noopener">
+          <div class="proj-thumb">
+            <span class="proj-year">2026</span>
+            <img src="https://public.tableau.com/static/images/Di/DifferenceinWorldPopulation2000-2025MakeoverMondayW392026/PopulationDifference2000-2005/4_3.png" alt="World Population Change 2000 - 2025 dashboard" loading="lazy">
+          </div>
+          <div class="proj-body">
+            <h3>World Population Change 2000 - 2025</h3>
+            <p>Makeover Monday view of how world population shifted between 2000 and 2025.</p>
+            <div class="proj-tags"><span class="tag">Demographics</span><span class="tag">Change</span></div>
+            <span class="proj-link">View on Tableau Public →</span>
+          </div>
+        </a>
+
         <a class="proj reveal" data-cat="creative" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/UFOSightingsintheContiguousUSMOMWK252026/UFOSightings" target="_blank" rel="noopener">
           <div class="proj-thumb">
             <span class="proj-year">2026</span>
@@ -745,9 +846,22 @@
           </div>
           <div class="proj-body">
             <h3>UFO Sightings in the United States</h3>
-            <p>Makeover Monday dashboard visualizing UFO sightings across the contiguous US, using NUFORC data and custom sigmoid-interpolated flight paths mapped by sighting shape.</p>
-            <div class="proj-why">Demonstrates data densification, table calculations & custom map rendering</div>
-            <div class="proj-tags"><span class="tag">Creative</span><span class="tag">Design</span><span class="tag">Advanced</span></div>
+            <p>NUFORC sightings across the contiguous US, with custom sigmoid-interpolated flight paths mapped by sighting shape.</p>
+            <div class="proj-why">Data densification, table calculations & custom map rendering</div>
+            <div class="proj-tags"><span class="tag">Creative</span><span class="tag">Advanced</span></div>
+            <span class="proj-link">View on Tableau Public →</span>
+          </div>
+        </a>
+
+        <a class="proj reveal" data-cat="people" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/TheStateofGlobalDemocracy/GlobalDemocracy" target="_blank" rel="noopener">
+          <div class="proj-thumb">
+            <span class="proj-year">2026</span>
+            <img src="https://public.tableau.com/static/images/Th/TheStateofGlobalDemocracy/GlobalDemocracy/4_3.png" alt="The State of Global Democracy dashboard" loading="lazy">
+          </div>
+          <div class="proj-body">
+            <h3>The State of Global Democracy</h3>
+            <p>Makeover Monday week 17: the condition of democracy around the world.</p>
+            <div class="proj-tags"><span class="tag">Politics</span><span class="tag">Global</span></div>
             <span class="proj-link">View on Tableau Public →</span>
           </div>
         </a>
@@ -759,63 +873,92 @@
           </div>
           <div class="proj-body">
             <h3>2025-26 Premier League Season</h3>
-            <p>Season-long dashboard tracking Premier League team and player performance through every week of the 2025-26 campaign.</p>
-            <div class="proj-why">A living dashboard - refreshed weekly across a full season</div>
-            <div class="proj-tags"><span class="tag">Sports</span><span class="tag">KPIs</span><span class="tag">Overview</span></div>
+            <p>Team and player performance through the 2025-26 Premier League campaign.</p>
+            <div class="proj-tags"><span class="tag">Sports</span><span class="tag">KPIs</span></div>
+            <span class="proj-link">View on Tableau Public →</span>
+          </div>
+        </a>
+
+        <a class="proj reveal" data-cat="business" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/AdministrativeSalesDashboard/Home" target="_blank" rel="noopener">
+          <div class="proj-thumb">
+            <span class="proj-year">2026</span>
+            <span class="votd-badge">★ Viz of the Day</span>
+            <img src="https://public.tableau.com/static/images/Ad/AdministrativeSalesDashboard/Home/4_3.png" alt="Administrative Sales Dashboard dashboard" loading="lazy">
+          </div>
+          <div class="proj-body">
+            <h3>Administrative Sales Dashboard</h3>
+            <p>Multi-page sales dashboard for administrative reporting.</p>
+            <div class="proj-tags"><span class="tag">Sales</span><span class="tag">Admin</span></div>
+            <span class="proj-link">View on Tableau Public →</span>
+          </div>
+        </a>
+
+        <a class="proj reveal" data-cat="business" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/KPIWidgets/KPIWidgets" target="_blank" rel="noopener">
+          <div class="proj-thumb">
+            <span class="proj-year">2025</span>
+            <span class="votd-badge">★ Viz of the Day</span>
+            <img src="https://public.tableau.com/static/images/KP/KPIWidgets/KPIWidgets/4_3.png" alt="KPI Widgets dashboard" loading="lazy">
+          </div>
+          <div class="proj-body">
+            <h3>KPI Widgets</h3>
+            <p>A library of KPI card designs for business dashboards.</p>
+            <div class="proj-tags"><span class="tag">KPIs</span><span class="tag">Design</span></div>
+            <span class="proj-link">View on Tableau Public →</span>
+          </div>
+        </a>
+
+        <a class="proj reveal" data-cat="creative" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/WorldSustainabilityMetrics/Sustainability" target="_blank" rel="noopener">
+          <div class="proj-thumb">
+            <span class="proj-year">2025</span>
+            <span class="votd-badge">★ Viz of the Day</span>
+            <img src="https://public.tableau.com/static/images/Wo/WorldSustainabilityMetrics/Sustainability/4_3.png" alt="World Sustainability Metrics dashboard" loading="lazy">
+          </div>
+          <div class="proj-body">
+            <h3>World Sustainability Metrics</h3>
+            <p>Country-level sustainability measures in one view.</p>
+            <div class="proj-tags"><span class="tag">Environment</span><span class="tag">Global</span></div>
+            <span class="proj-link">View on Tableau Public →</span>
+          </div>
+        </a>
+
+        <a class="proj reveal" data-cat="creative" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/OneDashboardAMonthRoundup/ODAM" target="_blank" rel="noopener">
+          <div class="proj-thumb">
+            <span class="proj-year">2025</span>
+            <span class="votd-badge">★ Viz of the Day</span>
+            <img src="https://public.tableau.com/static/images/On/OneDashboardAMonthRoundup/ODAM/4_3.png" alt="#OneDashboardAMonth Roundup dashboard" loading="lazy">
+          </div>
+          <div class="proj-body">
+            <h3>#OneDashboardAMonth Roundup</h3>
+            <p>A look back at a year of building one dashboard each month.</p>
+            <div class="proj-tags"><span class="tag">Community</span><span class="tag">Roundup</span></div>
             <span class="proj-link">View on Tableau Public →</span>
           </div>
         </a>
 
         <a class="proj reveal" data-cat="business" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/SalesDashboard_17329870588250/SalesDasboard" target="_blank" rel="noopener">
           <div class="proj-thumb">
-            <span class="proj-year">2025</span>
+            <span class="proj-year">2024</span>
             <span class="votd-badge">★ Viz of the Day</span>
-            <img src="https://public.tableau.com/static/images/Sa/SalesDashboard_17329870588250/SalesDasboard/4_3.png" alt="Sales Dashboard" loading="lazy">
+            <img src="https://public.tableau.com/static/images/Sa/SalesDashboard_17329870588250/SalesDasboard/4_3.png" alt="Sales Dashboard dashboard" loading="lazy">
           </div>
           <div class="proj-body">
             <h3>Sales Dashboard</h3>
-            <p>End-to-end sales performance dashboard tracking revenue, profit margins, and regional breakdowns with interactive filters.</p>
-            <div class="proj-why">Selected by Tableau as Viz of the Day</div>
-            <div class="proj-tags"><span class="tag">Sales</span><span class="tag">KPIs</span><span class="tag">Revenue</span></div>
+            <p>Sales performance with revenue, profit margins, and regional breakdowns.</p>
+            <div class="proj-tags"><span class="tag">Sales</span><span class="tag">Revenue</span></div>
             <span class="proj-link">View on Tableau Public →</span>
           </div>
         </a>
 
-        <a class="proj reveal" data-cat="business" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/SampleSuperstoreDashboard_17470960865060/HomePage" target="_blank" rel="noopener">
-          <div class="proj-thumb">
-            <span class="proj-year">2025</span>
-            <img src="https://public.tableau.com/static/images/Sa/SampleSuperstoreDashboard_17470960865060/HomePage/4_3.png" alt="Superstore Dashboard" loading="lazy">
-          </div>
-          <div class="proj-body">
-            <h3>Superstore Dashboard</h3>
-            <p>Comprehensive retail analytics on the classic Superstore dataset, with advanced Tableau techniques and multi-page navigation.</p>
-            <div class="proj-tags"><span class="tag">Retail</span><span class="tag">Sales</span><span class="tag">Profit</span></div>
-            <span class="proj-link">View on Tableau Public →</span>
-          </div>
-        </a>
-
-        <a class="proj reveal" data-cat="business" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/MarketingDashboard_17186155947600/Dashboard" target="_blank" rel="noopener">
+        <a class="proj reveal" data-cat="business" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/CustomerSupportDashboard_17274500677220/Overview" target="_blank" rel="noopener">
           <div class="proj-thumb">
             <span class="proj-year">2024</span>
-            <img src="https://public.tableau.com/static/images/Ma/MarketingDashboard_17186155947600/Dashboard/4_3.png" alt="Marketing Dashboard" loading="lazy">
+            <span class="votd-badge">★ Viz of the Day</span>
+            <img src="https://public.tableau.com/static/images/Cu/CustomerSupportDashboard_17274500677220/Overview/4_3.png" alt="Customer Support Dashboard dashboard" loading="lazy">
           </div>
           <div class="proj-body">
-            <h3>Marketing Dashboard</h3>
-            <p>Campaign performance analytics visualising marketing spend, conversion rates, and channel effectiveness.</p>
-            <div class="proj-tags"><span class="tag">Marketing</span><span class="tag">Campaigns</span><span class="tag">ROI</span></div>
-            <span class="proj-link">View on Tableau Public →</span>
-          </div>
-        </a>
-
-        <a class="proj reveal" data-cat="people" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/HRAttritionDashboard_17074409371810/Departments" target="_blank" rel="noopener">
-          <div class="proj-thumb">
-            <span class="proj-year">2024</span>
-            <img src="https://public.tableau.com/static/images/HR/HRAttritionDashboard_17074409371810/Departments/4_3.png" alt="HR Attrition Dashboard" loading="lazy">
-          </div>
-          <div class="proj-body">
-            <h3>HR Attrition Dashboard</h3>
-            <p>Employee attrition and retention analysis built on the Real World Fake Data HR dataset, with departmental drill-downs.</p>
-            <div class="proj-tags"><span class="tag">HR</span><span class="tag">#RWFD</span><span class="tag">Attrition</span></div>
+            <h3>Customer Support Dashboard</h3>
+            <p>Support ticket volume, resolution, and team performance.</p>
+            <div class="proj-tags"><span class="tag">Operations</span><span class="tag">Support</span></div>
             <span class="proj-link">View on Tableau Public →</span>
           </div>
         </a>
@@ -824,26 +967,51 @@
           <div class="proj-thumb">
             <span class="proj-year">2024</span>
             <span class="votd-badge">★ Viz of the Day</span>
-            <img src="https://public.tableau.com/static/images/He/HealthTracker_17222296039800/HealthTrackerMetrics/4_3.png" alt="Health Tracker Dashboard" loading="lazy">
+            <img src="https://public.tableau.com/static/images/He/HealthTracker_17222296039800/HealthTrackerMetrics/4_3.png" alt="Health Tracker Dashboard dashboard" loading="lazy">
           </div>
           <div class="proj-body">
             <h3>Health Tracker Dashboard</h3>
-            <p>Interactive health metrics visualisation helping users monitor and understand personal wellness data over time.</p>
-            <div class="proj-why">Selected by Tableau as Viz of the Day</div>
-            <div class="proj-tags"><span class="tag">Health</span><span class="tag">Wellness</span><span class="tag">Metrics</span></div>
+            <p>Personal health and wellness metrics over time.</p>
+            <div class="proj-tags"><span class="tag">Health</span><span class="tag">Metrics</span></div>
             <span class="proj-link">View on Tableau Public →</span>
           </div>
         </a>
 
-        <a class="proj reveal" data-cat="business" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/SuperStoreDashboard_17151044281660/ExecutiveSummary" target="_blank" rel="noopener">
+        <a class="proj reveal" data-cat="business" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/SampleSuperstoreDashboard_17470960865060/HomePage" target="_blank" rel="noopener">
           <div class="proj-thumb">
-            <span class="proj-year">2024</span>
-            <img src="https://public.tableau.com/static/images/Su/SuperStoreDashboard_17151044281660/ExecutiveSummary/4_3.png" alt="SuperStore Executive Summary dashboard" loading="lazy">
+            <span class="proj-year">2025</span>
+            <img src="https://public.tableau.com/static/images/Sa/SampleSuperstoreDashboard_17470960865060/HomePage/4_3.png" alt="Superstore Dashboard dashboard" loading="lazy">
           </div>
           <div class="proj-body">
-            <h3>SuperStore Executive Summary</h3>
-            <p>Executive-level overview distilling Superstore data into high-level KPIs, trends, and actionable business insights.</p>
-            <div class="proj-tags"><span class="tag">Executive</span><span class="tag">KPIs</span><span class="tag">Summary</span></div>
+            <h3>Superstore Dashboard</h3>
+            <p>Retail analytics on the Superstore dataset with multi-page navigation.</p>
+            <div class="proj-tags"><span class="tag">Retail</span><span class="tag">Profit</span></div>
+            <span class="proj-link">View on Tableau Public →</span>
+          </div>
+        </a>
+
+        <a class="proj reveal" data-cat="business" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/MarketingDashboard_17186155947600/Dashboard" target="_blank" rel="noopener">
+          <div class="proj-thumb">
+            <span class="proj-year">2024</span>
+            <img src="https://public.tableau.com/static/images/Ma/MarketingDashboard_17186155947600/Dashboard/4_3.png" alt="Marketing Dashboard dashboard" loading="lazy">
+          </div>
+          <div class="proj-body">
+            <h3>Marketing Dashboard</h3>
+            <p>Marketing spend, conversion rates, and channel effectiveness.</p>
+            <div class="proj-tags"><span class="tag">Marketing</span><span class="tag">ROI</span></div>
+            <span class="proj-link">View on Tableau Public →</span>
+          </div>
+        </a>
+
+        <a class="proj reveal" data-cat="people" href="https://public.tableau.com/app/profile/tobiloba.babajide/viz/HRAttritionDashboard_17074409371810/Departments" target="_blank" rel="noopener">
+          <div class="proj-thumb">
+            <span class="proj-year">2024</span>
+            <img src="https://public.tableau.com/static/images/HR/HRAttritionDashboard_17074409371810/Departments/4_3.png" alt="HR Attrition Dashboard dashboard" loading="lazy">
+          </div>
+          <div class="proj-body">
+            <h3>HR Attrition Dashboard</h3>
+            <p>Employee attrition and retention with departmental drill-downs.</p>
+            <div class="proj-tags"><span class="tag">HR</span><span class="tag">#RWFD</span></div>
             <span class="proj-link">View on Tableau Public →</span>
           </div>
         </a>
@@ -855,15 +1023,15 @@
           </div>
           <div class="proj-body">
             <h3>Premier League Squad Ages</h3>
-            <p>Visual analysis of average squad ages across Premier League teams, revealing roster composition and youth investment trends.</p>
-            <div class="proj-tags"><span class="tag">Sports</span><span class="tag">Football</span><span class="tag">EPL</span></div>
+            <p>Average squad age across Premier League teams.</p>
+            <div class="proj-tags"><span class="tag">Sports</span><span class="tag">EPL</span></div>
             <span class="proj-link">View on Tableau Public →</span>
           </div>
         </a>
 
         <a class="proj proj-all reveal" href="https://public.tableau.com/app/profile/tobiloba.babajide/vizzes" target="_blank" rel="noopener">
           <h3>View All Vizzes</h3>
-          <p>Explore the full collection - including 7× Viz of the Day winners.</p>
+          <p>Explore the full collection on Tableau Public.</p>
           <span class="proj-link">Browse Tableau Public Profile →</span>
         </a>
 
@@ -932,7 +1100,8 @@
 
       <div class="recognition reveal" style="margin-top:3rem;">
         <div class="recog"><b>7<i>×</i></b><span>Tableau Viz of the Day</span></div>
-        <div class="recog"><b>DataFam <i>Roundup</i></b><span>Featured by Tableau</span></div>
+        <div class="recog"><b>DataFam <i>Rising Star</i></b><span>2025 · plus Tableau Community Highlight</span></div>
+        <div class="recog"><b>10<i>×</i></b><span>Vizzies nominations (2025, 2026)</span></div>
         <div class="recog"><b>Employee of the <i>Month</i></b><span>Oaks Intelligence · June 2023</span></div>
       </div>
 
@@ -968,7 +1137,7 @@
         <a class="btn btn-ghost" href="Tobiloba-Babajide-CV.pdf" download="Tobiloba-Babajide-CV.pdf">Download CV ↓</a>
       </div>
       <div class="contact-links reveal">
-        <a href="https://www.linkedin.com/in/tobiloba-babajide/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/tobiloba-babajide-8202a5109/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/TobyTobi" target="_blank" rel="noopener">GitHub</a>
         <a href="https://public.tableau.com/app/profile/tobiloba.babajide" target="_blank" rel="noopener">Tableau Public</a>
         <a href="mailto:oluwatobiloba.babajide96@gmail.com">oluwatobiloba.babajide96@gmail.com</a>
