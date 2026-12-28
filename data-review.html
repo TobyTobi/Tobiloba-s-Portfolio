@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free 30-minute data review - Tobiloba Babajide</title>
+<meta name="description" content="I help businesses replace manual reports and confusing numbers with clear dashboards and next steps. Book a free 30-minute data review.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tobiloba-babajide.netlify.app/data-review.html">
+<meta property="og:title" content="Turn your data into useful actions.">
+<meta property="og:description" content="Book a free 30-minute data review with Tobiloba Babajide.">
+<meta property="og:image" content="https://tobiloba-babajide.netlify.app/review/share.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231A1A1A'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-weight='600' font-size='30' fill='%23E97627'%3ETB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* Same colours and fonts as styles.css. */
+  :root {
+    --bg: #FAF8F4; --bg-alt: #F1EEE7; --card: #FFFFFF; --ink: #1A1A1A; --ink-soft: #4A4A46; --muted: #6E6A62;
+    --line: #E3DFD6; --accent: #E97627; --accent-dark: #B9530D; --room: #F7F4ED;
+    --serif: 'Fraunces', Georgia, serif; --sans: 'Inter', -apple-system, sans-serif;
+    --lift: 0 1px 1px rgba(74,44,18,.05), 0 6px 12px -4px rgba(74,44,18,.08), 0 28px 56px -20px rgba(74,44,18,.22);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+  body { font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  img, svg { display: block; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 1.5rem; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 500; letter-spacing: -0.025em; line-height: 1.08; text-wrap: balance; }
+  h2 { font-size: clamp(2.1rem, 4.4vw, 3.3rem); }
+  h3 { font-size: 1.55rem; font-weight: 600; letter-spacing: -0.015em; line-height: 1.2; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  section { padding: 7rem 0 0; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.9rem; cursor: pointer;
+    font: 600 1rem/1.2 var(--sans); color: #fff; text-decoration: none; border: 0; border-radius: 100px; padding: 0.55rem 0.55rem 0.55rem 1.6rem;
+    background: linear-gradient(#3A3733, #161514); box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 2px 3px rgba(40,22,8,.3), 0 16px 28px -10px rgba(40,22,8,.5);
+    transition: transform .2s, box-shadow .2s;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:active { transform: translateY(1px); box-shadow: inset 0 2px 4px rgba(0,0,0,.4), 0 2px 4px rgba(40,22,8,.3); }
+  .btn i { width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(#F5914A, #DD6413); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 2px 4px rgba(0,0,0,.4); display: grid; place-items: center; flex-shrink: 0; }
+
+  /* ---------- TOP BAR ---------- */
+  .bar { position: sticky; top: 14px; z-index: 50; max-width: 660px; margin: 14px auto 0; padding: 0 1rem; }
+  .bar div { background: rgba(255,255,255,.72); -webkit-backdrop-filter: blur(18px) saturate(1.5); backdrop-filter: blur(18px) saturate(1.5); border-radius: 100px; display: flex; align-items: center; justify-content: space-between; padding: 0.4rem; box-shadow: inset 0 0 0 1px rgba(255,255,255,.8), var(--lift); }
+  .bar b { display: flex; align-items: center; gap: 0.7rem; font-family: var(--serif); font-weight: 600; font-size: 1.05rem; }
+  .bar em { font-style: normal; }
+  .bar a, .bar b { white-space: nowrap; }
+  .bar img { width: 42px; height: 42px; border-radius: 50%; }
+  .bar a { color: var(--ink); background: linear-gradient(#F5914A, #E26C1B); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 2px 5px rgba(160,70,10,.35); font-weight: 600; font-size: 0.9rem; text-decoration: none; border-radius: 100px; padding: 0.65rem 1.2rem; }
+
+  /* ---------- HERO ---------- */
+  .hero { --rw: max(100vw, 1240px); position: relative; text-align: center; margin-top: -70px; padding-top: calc(70px + 3.4rem); background: var(--room); overflow: hidden; }
+  .room { position: absolute; left: 50%; bottom: 0; width: var(--rw); height: calc(var(--rw) * .58); transform: translateX(-50%); -webkit-mask-image: linear-gradient(transparent, #000 32%); mask-image: linear-gradient(transparent, #000 32%); }
+  .room img { width: 100%; height: 100%; }
+  .hero .wrap { position: relative; }
+  h1 { font-size: clamp(3rem, 7.4vw, 6rem); line-height: 1; letter-spacing: -0.035em; font-variation-settings: 'opsz' 144; }
+  .lead { max-width: 35em; margin: 1.4rem auto 1.8rem; font-size: 1.13rem; color: var(--ink-soft); text-wrap: balance; }
+  .stage { position: relative; height: calc(var(--rw) * .375); margin-top: 1.4rem; }
+  .me { position: absolute; left: 50%; bottom: 0; height: 100%; width: auto; transform: translateX(-50%); filter: drop-shadow(34px 26px 34px rgba(84,50,22,.30)); }
+
+  /* The page slides over the scene as a sheet. */
+  .sheet { position: relative; background: var(--bg); border-radius: 44px 44px 0 0; margin-top: -44px; padding-top: 6rem; box-shadow: 0 -24px 60px -10px rgba(74,44,18,.24), inset 0 1px 0 #fff; }
+
+  /* ---------- PROBLEMS ---------- */
+  .probs { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1.8rem; margin-top: 3rem; }
+  .probs li { background: var(--card); border-radius: 30px; overflow: hidden; box-shadow: var(--lift); }
+  .probs img { width: 100%; height: auto; aspect-ratio: 720/500; object-fit: cover; }
+  .probs div { padding: 1.6rem 1.8rem 1.9rem; }
+  .probs p { margin-top: 0.45rem; color: var(--ink-soft); }
+
+  /* ---------- PROOF ---------- */
+  .watch { position: relative; border-radius: 40px; overflow: hidden; color: #fff; background: #262422; box-shadow: var(--lift); min-height: 640px; display: flex; align-items: center; }
+  .watch img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 100% 50%; }
+  .watch div { position: relative; padding: 3.6rem; max-width: 34rem; }
+  .watch h2 { font-size: clamp(2.3rem, 4.8vw, 3.8rem); }
+  .watch p { margin-top: 1.3rem; color: #D8D3CA; font-size: 1.05rem; max-width: 24em; }
+  .nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 3rem; text-align: center; }
+  .nums b { display: block; font: 500 clamp(2.8rem, 5vw, 4rem)/1 var(--serif); letter-spacing: -0.04em; }
+  .nums span { display: block; margin-top: 0.6rem; color: var(--ink-soft); max-width: 17em; margin-inline: auto; text-wrap: balance; }
+
+  /* ---------- REVIEW ---------- */
+  .review { display: grid; grid-template-columns: 1fr 1fr; background: var(--card); border-radius: 40px; overflow: hidden; box-shadow: var(--lift); }
+  .review img { width: 100%; height: 100%; min-height: 560px; object-fit: cover; }
+  .review > div { padding: 3.6rem 3.4rem; align-self: center; }
+  .steps { list-style: none; margin-top: 2.2rem; display: grid; gap: 1.7rem; }
+  .steps li { display: grid; grid-template-columns: 2.6rem 1fr; }
+  .steps b { font: 500 2rem/1 var(--serif); color: var(--accent-dark); }
+  .steps h3 { font-size: 1.35rem; }
+  .steps p { margin-top: 0.25rem; color: var(--ink-soft); }
+  .free { margin-top: 2rem; font-weight: 600; }
+
+  /* ---------- ABOUT ---------- */
+  .about { display: grid; grid-template-columns: 1fr 1.25fr; gap: 3.5rem; align-items: center; }
+  .about .art { width: 100%; height: auto; border-radius: 40px; box-shadow: var(--lift); }
+  .id { display: flex; align-items: center; gap: 1.2rem; margin-bottom: 1.6rem; }
+  .id img { width: 112px; height: 112px; border-radius: 50%; box-shadow: var(--lift); }
+  .id b { display: block; font: 600 1.45rem/1.2 var(--serif); }
+  .id span { color: var(--accent-dark); font-weight: 600; }
+  .about h2 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); margin-bottom: 1.1rem; }
+  .about p { color: var(--ink-soft); }
+  .btn.light { color: var(--ink); background: linear-gradient(#fff, #F1ECE3); padding: 1.05rem 1.6rem; box-shadow: inset 0 0 0 1px #DDD6CA, 0 2px 3px rgba(74,44,18,.12), 0 14px 24px -12px rgba(74,44,18,.35); }
+  .about .more { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 1.8rem; }
+
+  /* ---------- REVIEWS ---------- */
+  /* The 3D marks stand on the page. The reviews are thick paper cards that float in front of them. */
+  .voices { position: relative; overflow-x: clip; --vw: min(100vw, 1440px); padding-top: calc(7rem + var(--vw) * .05); }
+  .voices picture { position: absolute; left: 50%; top: 3rem; width: var(--vw); transform: translateX(-50%); mix-blend-mode: multiply; -webkit-mask: linear-gradient(transparent, #000 22%, #000 62%, transparent), linear-gradient(90deg, transparent, #000 1.5%, #000 98.5%, transparent); mask: linear-gradient(transparent, #000 22%, #000 62%, transparent), linear-gradient(90deg, transparent, #000 1.5%, #000 98.5%, transparent); -webkit-mask-composite: source-in; mask-composite: intersect; }
+  .voices picture img { width: 100%; height: auto; }
+  .voices .wrap { position: relative; }
+  .voices h2 { max-width: 9.5em; margin: 0 auto; text-align: center; }
+  .quotes { display: grid; grid-template-columns: 1fr 1fr; gap: 2.6rem; align-items: start; margin-top: calc(var(--vw) * .1); padding: 0 1.4rem; perspective: 1500px; }
+  .quotes > div { position: relative; transform-style: preserve-3d; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+  .quotes > div:first-child { transform: rotateY(9deg) rotateX(3deg) rotate(-1deg); } .quotes > div:last-child { transform: rotateY(-9deg) rotateX(3deg) rotate(1deg); margin-top: 3.6rem; }
+  .quotes > div:hover { transform: translateZ(40px); }
+  .quotes > div::before { content: ''; position: absolute; inset: 0; border-radius: 28px; background: linear-gradient(140deg, #F5914A, #DD6413); transform: translateZ(-46px) translate(-14px, 20px) rotate(-3.5deg); box-shadow: 0 40px 60px -20px rgba(74,44,18,.45); }
+  .quotes > div:last-child::before { background: linear-gradient(140deg, #45413C, #1B1917); transform: translateZ(-46px) translate(14px, 20px) rotate(3.5deg); }
+  .quotes blockquote { position: relative; background: linear-gradient(160deg, #fff 55%, #FBF6EE); border-radius: 28px; padding: 2.6rem; font: 350 1.3rem/1.5 var(--serif); text-wrap: pretty; box-shadow: inset 0 1px 0 #fff, 0 1px 0 #EFE7DA, 0 2px 0 #E9DFCF, 0 3px 0 #E2D6C4, 0 4px 0 #DACDB8, 0 10px 16px -4px rgba(74,44,18,.22), 0 36px 60px -18px rgba(74,44,18,.4); }
+
+  /* ---------- FORM ---------- */
+  .book { margin-top: 7rem; background: linear-gradient(#EFEAE0, #E7E0D3); padding: 6.5rem 0; }
+  .book .wrap { display: grid; grid-template-columns: 1fr 1.05fr; gap: 4.5rem; align-items: center; }
+  .book h2 { font-size: clamp(2.4rem, 5vw, 4rem); margin-bottom: 1.3rem; }
+  .book .say { color: var(--ink-soft); font-size: 1.08rem; max-width: 27em; }
+  form { background: var(--card); border-radius: 34px; padding: 2.2rem; display: grid; gap: 1.2rem; box-shadow: var(--lift), 0 60px 90px -50px rgba(74,44,18,.4); }
+  form label.f { display: grid; gap: 0.4rem; font-weight: 600; font-size: 0.92rem; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+  form .f input { font: 400 1rem var(--sans); color: var(--ink); background: #F6F3ED; border: 1px solid #D2CCC0; border-radius: 14px; padding: 0.9rem 1rem; width: 100%; box-shadow: inset 0 2px 4px rgba(74,44,18,.08); }
+  form .f input:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+  fieldset { border: 0; }
+  legend { font-weight: 600; font-size: 0.92rem; margin-bottom: 0.6rem; }
+  legend small { font-weight: 400; font-size: 0.85rem; color: var(--muted); margin-left: 0.4rem; }
+  .picks { display: flex; flex-wrap: wrap; gap: 0.55rem; position: relative; }
+  .picks input { position: absolute; opacity: 0; width: 1px; height: 1px; left: 40%; bottom: 0; }
+  .picks span { display: block; cursor: pointer; font-size: 0.93rem; font-weight: 500; padding: 0.6rem 1.05rem; border-radius: 100px; background: linear-gradient(#fff, #F4F0E9); box-shadow: inset 0 0 0 1px #D2CCC0, 0 2px 4px -1px rgba(74,44,18,.16); }
+  .picks input:checked + span { background: linear-gradient(#161514, #35322E); box-shadow: inset 0 2px 4px rgba(0,0,0,.5); color: #fff; }
+  .picks input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+  form .btn { justify-content: space-between; margin-top: 0.3rem; }
+  .ok { font-size: 0.85rem; color: var(--muted); }
+  .ok a, footer a { color: var(--accent-dark); }
+  footer { background: #E7E0D3; padding: 0 0 1.8rem; font-size: 0.88rem; color: #5E5A52; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.6rem; }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 1000px) {
+    .review > div { padding: 2.4rem 2rem; }
+    .about { grid-template-columns: 1fr; gap: 2.4rem; } .about .art { order: -1; }
+    .watch div { max-width: 26rem; padding: 2.4rem; } .watch { min-height: 520px; }
+  }
+  @media (max-width: 760px) {
+    .wrap { padding: 0 1.1rem; }
+    section { padding-top: 5rem; }
+    .hero { padding-top: calc(70px + 2.8rem); }
+    h1 { font-size: min(13.2vw, 5.4rem); }
+    .btn { white-space: nowrap; }
+    .room { width: 100%; height: auto; aspect-ratio: 860/1500; -webkit-mask-image: linear-gradient(transparent 12%, #000 42%); mask-image: linear-gradient(transparent 12%, #000 42%); }
+    .bar em { display: none; }
+    .me { display: none; }
+    .stage { height: 98vw; margin-top: 0; }
+    .sheet { border-radius: 32px 32px 0 0; margin-top: -32px; padding-top: 4rem; }
+    .probs, .review, .book .wrap { grid-template-columns: 1fr; }
+    .voices { padding-top: 5rem; } .voices picture { width: 100%; top: 9.4rem; } .voices h2 { max-width: 8.5em; }
+    .quotes { grid-template-columns: 1fr; gap: 2.6rem; margin-top: 62vw; padding: 0 0.5rem; } .quotes > div:last-child { margin-top: 0; }
+    .quotes > div:first-child { transform: rotateY(5deg) rotateX(2deg) rotate(-1deg); } .quotes > div:last-child { transform: rotateY(-5deg) rotateX(2deg) rotate(1deg); }
+    .quotes blockquote { font-size: 1.15rem; padding: 1.7rem 1.5rem; }
+    .probs { gap: 1.2rem; margin-top: 2rem; } .probs li, .watch, .review, .about .art { border-radius: 26px; }
+    .probs div { padding: 1.3rem 1.4rem 1.6rem; }
+    .watch { display: block; min-height: 0; padding-top: 92vw; } .watch img { height: 100vw; object-position: 92% 50%; -webkit-mask-image: linear-gradient(#000 82%, transparent); mask-image: linear-gradient(#000 82%, transparent); }
+    .watch div { padding: 0 1.5rem 2.2rem; }
+    .nums { grid-template-columns: 1fr; gap: 1.6rem; margin-top: 2.4rem; }
+    .review img { min-height: 0; aspect-ratio: 1; height: auto; } .review > div { padding: 2rem 1.4rem 2.2rem; }
+    .id img { width: 96px; height: 96px; }
+    .book { margin-top: 5rem; padding: 4rem 0; } .book .wrap { gap: 2rem; }
+    form { padding: 1.3rem; border-radius: 26px; }
+  }
+  @media (max-width: 420px) { .two { grid-template-columns: 1fr; } .btn { padding-left: 1.2rem; gap: 0.6rem; font-size: 0.97rem; } form { padding: 1.3rem 1.05rem; } form .btn { font-size: clamp(0.72rem, 3.7vw, 0.9rem); padding-left: 1rem; } form .btn i { width: 36px; height: 36px; } .picks { gap: 0.45rem; } .picks span { font-size: 0.86rem; padding: 0.65rem 0.8rem; } }
+  @media (max-width: 350px) { .btn { white-space: normal; } .bar b { font-size: 0.9rem; } .bar a { font-size: 0.8rem; padding: 0.6rem 0.8rem; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .quotes > div { transition: none; } }
+</style>
+</head>
+<body>
+
+<header class="bar"><div><b><img src="headshot.jpg" alt="" width="42" height="42"><span>Tobiloba <em>Babajide</em></span></b><a href="#book">Book a free review</a></div></header>
+
+<main>
+  <div class="hero">
+    <picture class="room"><source media="(max-width: 760px)" srcset="review/hero-phone.webp"><img src="review/hero.webp" width="2000" height="1160" alt="A laptop, tablet and phone. The laptop and tablet show dashboards. The phone shows a sample next step: call the customers who stopped ordering." fetchpriority="high"></picture>
+    <div class="wrap">
+      <h1>Turn your data<br>into useful actions</h1>
+      <p class="lead">I help businesses replace manual reports and confusing numbers with clear dashboards and next steps</p>
+      <a class="btn" href="#book">Book a free 30-minute data review <i><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14L14 4M6 4h8v8"/></svg></i></a>
+    </div>
+    <div class="stage"><img class="me" src="headshot-cutout.webp" width="488" height="617" alt="Tobiloba Babajide"></div>
+  </div>
+
+  <div class="sheet">
+    <div class="wrap">
+      <h2>Four problems I solve most</h2>
+      <ul class="probs">
+        <li><img src="review/manual.webp" width="720" height="530" alt="A tall stack of printed weekly reports with a pen on top" loading="lazy"><div><h3>Manual reports</h3><p>Someone copies the same numbers into the same spreadsheet, again and again.</p></div></li>
+        <li><img src="review/match.webp" width="720" height="530" alt="Two phones that show different totals for the same month" loading="lazy"><div><h3>Numbers that do not match</h3><p>Two reports, two answers. The meeting becomes a debate about which one is right.</p></div></li>
+        <li><img src="review/slow.webp" width="720" height="530" alt="An hourglass with running sand" loading="lazy"><div><h3>Slow dashboards</h3><p>People wait for the page, give up, and ask someone to send the numbers.</p></div></li>
+        <li><img src="review/idle.webp" width="720" height="530" alt="A bar chart kept under a glass dome" loading="lazy"><div><h3>Full dashboard development</h3><p>You need a dashboard built from start to finish, from the raw data to the screen your team opens.</p></div></li>
+      </ul>
+    </div>
+
+    <section>
+      <div class="wrap about">
+        <div>
+          <div class="id"><img src="headshot.jpg" alt="Tobiloba Babajide" width="112" height="112" loading="lazy"><div><b>Tobiloba Babajide</b><span>2X Tableau Ambassador</span></div></div>
+          <h2>You work with me directly, from the first call to the finished dashboard</h2>
+          <p>I am a data analyst and consultant in Lagos with more than 3 years of experience. I connect your data sources, agree with you what each number means, and build dashboards that your team can use alone. Tableau Public selected each of the three on this wall as Viz of the Day.</p>
+          <div class="more"><a class="btn light" href="index.html" target="_blank" rel="noopener">View my portfolio</a><a class="btn light" href="Tobiloba-Babajide-CV.pdf" download="Tobiloba-Babajide-CV.pdf">Download CV</a></div>
+        </div>
+        <img class="art" src="review/gallery.webp" width="1240" height="980" alt="Three of my dashboards framed on a gallery wall" loading="lazy">
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="watch">
+          <img src="review/watch.webp" width="1500" height="920" alt="A stopwatch stopped at 15 seconds" loading="lazy">
+          <div><h2>A dashboard load time cut from over 2 minutes to 15 seconds</h2><p>I moved the heavy calculations out of the dashboard, so people no longer wait for it</p></div>
+        </div>
+        <div class="nums">
+          <div><b>400</b><span>hours of manual report work removed in one year</span></div>
+          <div><b>15+</b><span>live dashboards managed from raw data to release</span></div>
+          <div><b>7</b><span>Viz of the Day selections on Tableau Public</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="voices">
+      <picture><source media="(max-width: 760px)" srcset="review/quotes-phone.webp"><img src="review/quotes.webp" width="2000" height="1060" alt="" loading="lazy"></picture>
+      <div class="wrap">
+        <h2>What it is like to work with me</h2>
+        <div class="quotes">
+          <div><blockquote>I had the opportunity to work with Tobiloba and he was truly amazing. He made our lives easier with his approach to work. He always paid close attention and delivered as expected. I would recommend Tobiloba anytime I have the opportunity. Cheers mate</blockquote></div>
+          <div><blockquote>I had the pleasure of working alongside Tobi and he is a great Data Analyst. He was both analytical and creative and he was always someone you could count on. He had the ability to organize complex projects while keeping teams aligned. Any organization would be fortunate to have Tobi on board.</blockquote></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="review">
+          <img src="review/table.webp" width="1000" height="1080" alt="Two chairs at a round table with a dashboard on a tablet" loading="lazy">
+          <div>
+            <h2>What happens in the review</h2>
+            <ol class="steps">
+              <li><b>1</b><div><h3>You bring one problem</h3><p>A slow report, two numbers that disagree, a decision you cannot make.</p></div></li>
+              <li><b>2</b><div><h3>We look at it together</h3><p>We follow the data from where it starts to where it goes wrong.</p></div></li>
+              <li><b>3</b><div><h3>You leave with a next step</h3><p>One clear action that you can take yourself or give to your team.</p></div></li>
+            </ol>
+            <p class="free">It takes 30 minutes, it is free, and you do not have to work with me afterwards</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="book" id="book">
+      <div class="wrap">
+        <div>
+          <h2>Bring me your biggest data problem</h2>
+          <p class="say">Send this short form. I will contact you within one business day to agree a time for your free review.</p>
+        </div>
+      <form name="data-review" method="POST" action="/thanks-review.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="data-review">
+        <input type="hidden" name="problems"><input type="hidden" name="utm_source"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content">
+        <p hidden><label>Leave this empty <input name="bot-field"></label></p>
+        <div class="two">
+          <label class="f">Name<input name="name" autocomplete="name" required></label>
+          <label class="f">Business<input name="business" autocomplete="organization" required></label>
+        </div>
+        <label class="f">Phone or email<input name="contact" required></label>
+        <fieldset>
+          <legend>Biggest data problem <small>Choose all that apply</small></legend>
+          <div class="picks">
+            <label><input type="checkbox" value="Manual reports"><span>Manual reports</span></label>
+            <label><input type="checkbox" value="Numbers do not match"><span>Numbers do not match</span></label>
+            <label><input type="checkbox" value="Slow dashboards"><span>Slow dashboards</span></label>
+            <label><input type="checkbox" value="Full dashboard development"><span>Full dashboard development</span></label>
+            <label><input type="checkbox" value="Something else"><span>Something else</span></label>
+          </div>
+        </fieldset>
+        <button class="btn" type="submit">Book a free 30-minute data review <i><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14L14 4M6 4h8v8"/></svg></i></button>
+        <p class="ok">By sending this form, you agree that I can contact you about your request. Read the <a href="privacy.html">privacy policy</a>.</p>
+      </form>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer><div class="wrap"><span>Tobiloba Babajide, Lagos, Nigeria</span><a href="privacy.html">Privacy policy</a></div></footer>
+
+<script>
+  // Keep the ad's tracking tags with each lead.
+  const params = new URLSearchParams(location.search);
+  document.querySelectorAll('input[name^="utm_"]').forEach(i => { i.value = params.get(i.name) || ''; });
+
+  // Join the chosen problems into one field, and ask for at least one.
+  const form = document.forms['data-review'], picks = [...form.querySelectorAll('.picks input')];
+  const sync = () => {
+    const chosen = picks.filter(b => b.checked).map(b => b.value);
+    form.elements.problems.value = chosen.join(', ');
+    picks[0].setCustomValidity(chosen.length ? '' : 'Choose at least one problem.');
+  };
+  picks.forEach(b => b.addEventListener('change', sync));
+  sync();
+</script>
+</body>
+</html>
